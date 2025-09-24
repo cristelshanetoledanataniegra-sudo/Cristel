@@ -1,0 +1,301 @@
+</html><!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title> ADUBLICATE SA XMNSFBSD</title>
+	<link rel="stylesheet" href="style.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Libertinus+Keyboard&family=Libertinus+Serif+Display&family=Story+Script&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="header">
+	<div class="container">
+		<div class="navbar">
+    	 <div class="logo">
+    	 	<img src="https://png.pngtree.com/png-vector/20220705/ourmid/pngtree-pizza-logo-design-png-image_5683063.png" width="125px">
+    	 </div>
+
+
+    	 <nav>
+    	 	<ul>
+    	 	<li><a href="#">Home</a></li>
+    	 	<li><a href="#">Menu</a></li>
+    	 	<li><a href="#">News</a></li>
+    	 	<li><a href="#">Galerry</a></li>
+    	 	<li><a href="#">About</a></li>
+    	 </ul>
+    	 </nav>
+
+    	  <div class="row">     
+     	<div class="col-2">
+     		<h1>One Bite, <br> Endless Happiness!</h1>
+     		<p>In a world full of choices<br> always choose pizza.</p>
+     		<a href="" class="btn">Explore Now &#8594;</a>
+
+     	</div>
+     	<div class="col-2">
+     	<img src="https://t4.ftcdn.net/jpg/07/26/81/45/360_F_726814546_vPP6japeeIpL2aFg3QJQmnNnvINzTRPu.png">
+ 
+     	</div>
+     </div>
+    </div>
+    
+ <!--Home section ends-->
+ <!--Menu section start-->
+
+<h2>PIZZA FLAVORS</h2>
+ 
+ <nav>
+ 	<ul>
+ 		<a href="#"><li>Home</li>
+ 	   <a href="#"><li>Menu</li>
+ 	   	<a href="#"><li>News</li>
+ 	   		<a href="#"><li>Galerry</li>
+ 	   		<a href="#"><li>About</li>
+ 	</ul>
+ </nav>
+ 
+<section class="items">
+	<div class="item">
+		<img src="https://media.istockphoto.com/id/1145094200/photo/close-up-of-well-done-fresh-appetizing-crab-stick-ham-cheese-pizza-being-served-on-a-wooden.jpg?s=170667a&w=0&k=20&c=bsxLIagsVftiDX_Wk8fsvbsIhS-txPgySF33XWzFMBE=" width="250px" height="200px">
+		<h4>Ham&Crabstick </h4>
+		<button>Order</button>
+	</div>
+
+<div class="item">
+		<img src="https://media.istockphoto.com/id/1349383878/photo/hawaiian-pizza-with-ham-and-pineapple.jpg?s=612x612&w=0&k=20&c=P7rJNWhe1utWDDXUa4ZyZdnl4C5he8jfWD-dKf_hefI=" width="250px" height="200px">
+		<h4>Hawaiian </h4>
+		<button>Order</button>
+	</div>
+
+<div class="item">
+		<img src="https://www.tastingtable.com/img/gallery/skip-pepperoni-theres-another-popular-pork-topping-your-pizza-deserves/intro-1723137825.jpg" width="250px" height="200px">
+		<h4>Pork Deluxe</h4>
+		<button>Order</button>
+	</div>
+
+<div class="item">
+		<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvIPQ4uJYLep2rGDByxdcpmaRMdZrtJnocGw&s" width="250px" height="200px" >
+		<h4>Double Pepporoni </h4>
+		<button>Order</button>
+   </div>
+
+<div class="item">
+		<img src="https://img.freepik.com/premium-photo/dynamic-food-explosion-meat-lovers-pizza-with-sausage-bacon-ham-pepperoni-ingredients-flying_875755-5490.jpg" width="250px" height="200px">
+		<h4>Bacon & Sausage </h4>
+		<button>Order</button>
+	</div>
+
+<div class="item">
+		<img src="https://static.vecteezy.com/system/resources/previews/027/808/789/non_2x/appetizing-hawaiian-pizza-composed-with-ham-grilled-chicken-bacon-pineapple-green-peppers-onions-yellow-sauce-mozzarella-cheese-ricotta-grated-parmesan-as-toppings-photo.jpg" width="250px" height="200px">
+		<h4>Chicken & pineapple </h4>
+		<button>Order</button>
+	</div>
+
+<div class="item">
+		<img src="https://amiraspantry.com/wp-content/uploads/2022/03/seafood-pizza-iii.jpg" width="250px" height="200px">
+		<h4>Super Seafood</h4>
+		<button>Order</button>
+	</div>
+
+<div class="item">
+		<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReozgiNUY-ylPPNCVURTKvGCPFKDoRhCeQkw&s"width="250px" height="200px">
+		<h4>Veggie</h4>
+		<button>Order</button>
+   </div>
+
+<div class="item">
+		<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBoc6qRu1682VYvzv1ZO05JZhkYe2lvj_pLw&s" width="250px" height="200px">
+		<h4>Burger Pizza</h4>
+		<button>Order</button>
+   </div>
+
+<div class="item">
+		<img src="https://media.istockphoto.com/id/1147846777/photo/ice-tea-with-lemon-and-mint-in-a-jar.jpg?s=612x612&w=0&k=20&c=LrCa7Ny9H580VptcQvtR0t9lCNM1Af-IaLMl3LC52fc=" width="250px" height="200px">
+		<h4>Lemon Iced Tea</h4>
+		<button>Order</button>
+   </div>
+ 
+<div class="item">
+		<img src="https://static.vecteezy.com/system/resources/thumbnails/029/854/734/small_2x/coca-cola-coca-cola-with-ice-cubes-in-a-glass-isolated-on-white-background-generative-aigenrative-ai-photo.jpg"width="250px" height="200px">
+		<h4>Coca-Cola</h4>
+		<button>Order</button>
+   </div>
+
+
+<div class="item">
+		<img src="https://cdn.tictuk.com/04d917c0-7bcd-6ced-acad-3e4db2bcbfd5/menus/SPRITE-L.jpg" width="250px" height="200px">
+		<h4>Sprite</h4>
+		<button>Order</button>
+   </div>
+
+</section>
+
+<!---News-->
+
+<section id="news">
+
+	 <img src="https://marketplace.canva.com/EAGx_y5wRk0/1/0/1600w/canva-red-and-yellow-playful-food-sale-banner-landscape-T3xdJ4jZyxQ.jpg" height="800px" width="1400px">
+
+</section>
+
+<!--Galerry-->
+
+<section id="Galerry">
+	
+	<img src="https://media.istockphoto.com/id/914989896/photo/multiracial-happy-young-people-laughing-eating-pizza-together-in-pizzeria.jpg?s=612x612&w=0&k=20&c=FweMcEw5sDH78he6VIKslPTms3zqMVk6noV4urD8jrw=" >
+	<img src="https://www.akcrust.com/hs-fs/hubfs/Blog_Images/Common%20Restaurant%20Complaints%20and%20Solutions.jpg?length=700&name=Common%20Restaurant%20Complaints%20and%20Solutions.jpg">
+	<img src="https://miro.medium.com/1*duot6uXEkxqMF9NG4Goz8Q.jpeg">
+	<img src="https://www.bistromd.com/cdn/shop/articles/600300p423EDNmainimg-Eating-Healthy-Restaurant-Meals-Are-Higher-in-Calories_2b7afbe4-6874-43f3-a2dd-5f5f441f5025.jpg?v=1668022684">
+
+
+</section>
+
+<style>
+	*{
+	margin: 0;
+	padding: 0;
+	box-sizzing: border-box;
+}
+
+body{
+  font-family: "Story Script", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+
+.navbar{
+	display: flex;
+    align-items: center;
+    padding: 20px;
+}
+
+nav{
+	flex: 1;
+	text-align: right;
+	background-color: lightpink;
+	display: grid;
+	place-items: center;
+
+}
+nav ul{
+	display: inline-block;
+	list-style-type: none ;
+
+}
+nav ul li{
+	display: inline-block;
+	margin-right: 20px;
+}
+nav ul a{
+	display: inline-block;
+	padding:20px;
+	text-decoration: none;
+   color:#000;
+   transition: 0.2s ease-in;
+   font-size: 18px;
+}
+nav ul a:hover{
+	background-color: deeppink;
+	color: white;
+}
+a{
+	text-decoration: none;
+	color: #555;
+}
+p{
+	color: #555;
+}
+.container{ 
+	max-width: 1300px;
+	margin: auto;
+	padding-left: 25px;
+	padding-right: 25px;
+ }
+ .row{
+ 	display: flex ;
+ 	align-items: center;
+ 	flex-wrap: wrap;
+ 	justify-content: space-around;
+ }
+.col-2{
+	flex-basis: 50%;
+	min-width: 300px;
+}
+.col-2 img{
+	max-width: 530px;
+	padding: 30px 0;
+}
+.col-2 h1{
+ font-size: 50px;
+line-height: 60px;
+margin: 25px 0;
+}
+.btn{
+   display:  inline-block;
+   background: #ff523b;
+   color: #fff;
+   padding: 8px 30px;
+   margin: 30px 0;
+   border-radius: 30px;
+   transition: background 0.5s;
+}
+.btn:hover{
+	background: #563434;
+
+}
+.header{
+	background: radial-gradient(#fff,#ffd6d6);
+}
+h2{
+  text align: center;
+	color: lightred;
+    padding: 20px;
+}
+.items{
+
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	padding: 30px 20px;
+	grid-column-gap: 20px;
+	grid grid-row-gap: 30px;
+}	
+.item img{
+	width: 100%;
+	height: 300px;
+	object-fit: cover;
+	curson: pointer;
+	transition: 0.2s ease;
+}
+.item img:hover{
+	transform: scale(1.04);
+}
+.item h4{
+	padding: 5px;
+	text-align:center;
+}
+.item button{
+	padding: 5px 30px;
+	border: none;
+	outline: none;
+	background-color: red;
+	color: white;
+	cursor: pointer;
+	border-radius: 4px;
+	font-size: 20px;
+	display: block;
+	margin: 0 auto;
+}
+
+
+
+</style>
+
+
+</body>
+</html>
