@@ -1,3 +1,0 @@
-# Cristel
-ushshhxsnxjsnsms
-jsnxhxnsmsmsm
